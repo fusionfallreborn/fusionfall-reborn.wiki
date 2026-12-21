@@ -19,3 +19,6 @@
 * [[FusionFall Versions Compared|FusionFall-Versions-Compared-Reborn-Forever-OpenFusion-and-Retrobution]]
 * [[Localhost 127.0.0.1 Server & Saves|Localhost-127.0.0.1-OpenFusion-Server-and-Save-Data-Guide]]
 * [[Medal Book, Custom Nanos & GM Codes|December-Medal-Book-Custom-Nanos-and-GM-Command-Reference]]
+* [Servers & Astroturf DNS Check](FusionFall-Servers-and-Domain-Verification)
+* [PlayFusionFall.com Directory](https://playfusionfall.com/)
+* [DownloadFusionFall.com SHA-256](https://downloadfusionfall.com/)

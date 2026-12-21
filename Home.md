@@ -34,3 +34,11 @@ Welcome to the official GitHub Wiki for **FusionFall Reborn** — the collaborat
 6. **[[FusionFall Versions Compared: Reborn, Forever, OpenFusion and Retrobution|FusionFall-Versions-Compared-Reborn-Forever-OpenFusion-and-Retrobution]]** — Neutral architectural comparison of active community editions and clarification of defunct historical revivals.
 7. **[[Localhost 127.0.0.1 OpenFusion Server and Save Data Guide|Localhost-127.0.0.1-OpenFusion-Server-and-Save-Data-Guide]]** — Managing portable `saves/save.db` SQLite characters, moving saves between PCs, and inspecting database tables safely.
 8. **[[December Medal Book, Custom Nanos and GM Command Reference|December-Medal-Book-Custom-Nanos-and-GM-Command-Reference]]** — All 247 December Medals, 66 live server progression metrics, Frankie (`#42`) & Lee Kanker (`#41`) Nanos, and `/itemN` developer commands.
+
+---
+
+## Companion Verification & Server Directory Portals (Updated Dec 2026)
+- **[PlayFusionFall.com — Live FusionFall Servers Directory, Comparisons & Browser WebGL2 Benchmark](https://playfusionfall.com/)**
+- **[DownloadFusionFall.com — Verified Launchers, OS Setup & Local Web Crypto SHA-256 Verifier](https://downloadfusionfall.com/)**
+- **[FusionFall.org — Play FusionFall Forever Instantly in WebGL2 Browser or Windows](https://fusionfall.org/play-fusionfall/)**
+- **[Wiki Advisory: FusionFall Servers Directory & Shared-Nameserver Astroturf Check](https://github.com/fusionfallreborn/fusionfall-reborn/wiki/FusionFall-Servers-and-Domain-Verification)**
