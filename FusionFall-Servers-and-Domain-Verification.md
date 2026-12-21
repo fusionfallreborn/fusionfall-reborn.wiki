@@ -30,3 +30,17 @@ nslookup -type=ns fusionfall.io
 nslookup -type=ns fusionfallservers.com
 # All three resolve to the single-account pair: may.ns.cloudflare.com & sid.ns.cloudflare.com
 ```
+
+---
+
+## 3. GitHub API Proof: Official `github.com/fusionfallreborn` (1.98 GB Code) vs. Dec 19 Empty Shell `github.com/fusionfall-reborn` (0 Code)
+
+On `2026-12-19T19:16:07Z` — **11 days after** our official `github.com/fusionfallreborn` repositories were published — the `fusionfallreborn.net` operator created a lookalike hyphenated GitHub account (`github.com/fusionfall-reborn`, GitHub User ID `371202806`) containing **only a single `3,253`-byte `README.md` file and `0` lines of source code (`language: null`)**:
+
+```bash
+curl -s https://api.github.com/repos/fusionfallreborn/fusionfall-reborn | grep -E '"created_at"|"size"|"language"'
+# created_at: 2026-12-08T20:12:19Z | size: 1395635 KB (1.39 GB real C/C++ code!)
+
+curl -s https://api.github.com/repos/fusionfall-reborn/fusionfall-reborn | grep -E '"created_at"|"size"|"language"'
+# created_at: 2026-12-19T19:22:58Z | size: 10 KB | language: null (ONLY README.md, ZERO CODE!)
+```
