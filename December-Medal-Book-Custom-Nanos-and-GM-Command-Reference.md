@@ -1,6 +1,6 @@
 # December Medal Book, Custom Nanos and GM Command Reference
 
-**FusionFall Reborn `v1.7.1`** combines the full level 1–36 *Cartoon Network Universe: FusionFall* progression with restored December expansion features, 66 live server-tracked achievement metrics, custom Nanos, and full offline GM/developer commands.
+**FusionFall Reborn `v1.7.1`** combines the full level 1–36 *FusionFall* progression with restored December expansion features, 66 live server-tracked achievement metrics, custom Nanos, and full offline GM/developer commands.
 
 * **Searchable Item, Nano & GM Command Database:** **[https://fusionfallreborn.com/docs/reference/ingame-command-list/](https://fusionfallreborn.com/docs/reference/ingame-command-list/)**
 * **December Medal Book Walkthrough:** **[https://fusionfallreborn.com/guides/december-medal-book/](https://fusionfallreborn.com/guides/december-medal-book/)**

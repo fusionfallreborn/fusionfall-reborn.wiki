@@ -50,4 +50,4 @@ Paste the 64-character hex string into **[https://fusionfallreborn.com/tools/ver
 
 * **Linux / Source Compilation:** Clone `https://github.com/fusionfallreborn/fusionfall-reborn.git`, run `./scripts/build-server.sh` and `./scripts/start-linux.sh`, or follow **[Compiling & Build Instructions](https://fusionfallreborn.com/docs/development/compiling-and-build/)**.
 * **Lightweight September Pure WebGL2 Edition (`v1.0.1`):** Lower-spec laptops that prefer the pure Three.js/WebGL2 baseline without the December WASM engine overlay can inspect **[fusionfallreborn/fusionfall-reborn-september](https://github.com/fusionfallreborn/fusionfall-reborn-september)**.
-* **Zero-Download Browser Multiplayer Option:** To play online with friends on macOS, Windows, Linux, iOS, or Android without downloading an archive, open **[FusionFall Forever (`fusionfall.org/play-fusionfall/`)](https://fusionfall.org/play-fusionfall/)**.
+* **Zero-Download Browser Multiplayer Option:** To play online with friends on macOS, Windows, Linux, iOS, or Android without downloading an archive, open **[FusionFall.org (`fusionfall.org/play-fusionfall/`)](https://fusionfall.org/play-fusionfall/)**.

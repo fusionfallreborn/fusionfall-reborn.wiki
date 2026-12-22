@@ -1,6 +1,6 @@
 # Play FusionFall Online or Offline in 2026 (Browser, Windows & Local Server Guide)
 
-Players returning to *Cartoon Network Universe: FusionFall* in 2026 generally want one of two distinct experiences: **private offline singleplayer & modding on their own PC**, or **live online multiplayer with friends in a shared browser/desktop world**.
+Players returning to *FusionFall* in 2026 generally want one of two distinct experiences: **private offline singleplayer & modding on their own PC**, or **live online multiplayer with friends in a shared browser/desktop world**.
 
 Because each community project maintains separate save databases, choosing the right entry point upfront keeps your characters organized:
 
@@ -20,20 +20,20 @@ Choose **[FusionFall Reborn (`fusionfallreborn.com`)](https://fusionfallreborn.c
 
 ---
 
-## Option 2: Play Online Multiplayer With Friends (`FusionFall Forever` — Zero-Install Browser & PC)
+## Option 2: Play Online Multiplayer With Friends (`FusionFall.org` — Zero-Install Browser & PC)
 
-Choose **[FusionFall Forever (`fusionfall.org/play-fusionfall/`)](https://fusionfall.org/play-fusionfall/)** when you want an active, populated multiplayer MMO world with live events, trading, group Fusion Lairs, and cross-device cloud characters:
+Choose **[FusionFall.org (`fusionfall.org/play-fusionfall/`)](https://fusionfall.org/play-fusionfall/)** when you want an active, populated multiplayer MMO world with live events, trading, group Fusion Lairs, and cross-device cloud characters:
 
 * **Instant WebGL2 Browser Play (No Download Needed):** Runs directly inside Chrome, Edge, Firefox, or Safari on Windows, macOS, Linux, Chromebook, phones, and tablets inside your browser's standard origin sandbox ([How Browser Play Works](https://fusionfall.org/guides/play-fusionfall-without-download/)).
-* **Optional Signed Windows Launcher:** Desktop players can also use the Forever Windows client with fail-closed RSA-3072 signed content updates ([Browser Sandbox & Launcher Safety](https://fusionfall.org/fusionfall-safety/)).
+* **Optional Signed Windows Launcher:** Desktop players can also use the FusionFall.org Windows client with fail-closed RSA-3072 signed content updates ([Browser Sandbox & Launcher Safety](https://fusionfall.org/fusionfall-safety/)).
 * **100% Free Progression (Levels 1–36):** Every zone, mission, Nano, and boss is free with no trial or time limit.
-* **Community Matchmaking:** Coordinate Lair groups and events in the **[FusionFall Forever Discord (`discord.gg/fusionfall`)](https://discord.com/invite/fusionfall)**.
+* **Community Matchmaking:** Coordinate Lair groups and events in the **[FusionFall.org Discord (`discord.gg/fusionfall`)](https://discord.com/invite/fusionfall)**.
 
 ---
 
 ## Option 3: Upstream OpenFusion Preserved Era Servers (`2010 Original` & `2011 Academy`)
 
-Players specifically seeking unmodified historical preservation snapshots of Cartoon Network's **January 4, 2010 (`beta-20100104` Original/Future)** or **October 13, 2011 (`beta-20111013` Academy)** clients can use upstream **[OpenFusion (`github.com/OpenFusionProject/OpenFusion`)](https://github.com/OpenFusionProject/OpenFusion)** — the foundational MIT open-source C++ server emulator upon which FusionFall Reborn's bundled local server is built.
+Players specifically seeking unmodified historical preservation snapshots of classic animated's **January 4, 2010 (`beta-20100104` Original/Future)** or **October 13, 2011 (`beta-20111013` Academy)** clients can use upstream **[OpenFusion (`github.com/OpenFusionProject/OpenFusion`)](https://github.com/OpenFusionProject/OpenFusion)** — the foundational MIT open-source C++ server emulator upon which FusionFall Reborn's bundled local server is built.
 
 ---
 

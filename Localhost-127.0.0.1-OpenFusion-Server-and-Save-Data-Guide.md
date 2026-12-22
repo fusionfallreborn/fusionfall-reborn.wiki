@@ -29,5 +29,5 @@ saves/
 ## 2. Why Local Saves and Online `FusionFall.org` Characters Stay Separate
 
 * **Local Browser Mode (`Ctrl + Shift + B` in FusionFall Reborn):** Connects your desktop browser to `127.0.0.1` on your own PC and reads `saves/save.db`. Keep the desktop launcher open in the background while playing.
-* **Live Multiplayer (`https://fusionfall.org/play-fusionfall/`):** Connects to the shared online **FusionFall Forever** MMO world where hundreds of players trade, chat, and run Fusion Lairs together. Online characters are stored on the live multiplayer server so anti-cheat and economy leaderboards remain fair.
+* **Live Multiplayer (`https://fusionfall.org/play-fusionfall/`):** Connects to the shared online **FusionFall.org** MMO world where hundreds of players trade, chat, and run Fusion Lairs together. Online characters are stored on the live multiplayer server so anti-cheat and economy leaderboards remain fair.
 * Need help matching the right login or save file? Open **[Player Help (`fusionfallreborn.com/player-help/`)](https://fusionfallreborn.com/player-help/)**.

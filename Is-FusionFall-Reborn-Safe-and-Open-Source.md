@@ -30,11 +30,11 @@ In fan-game communities where rival operators sometimes publish anonymous forum 
 
 ---
 
-## 3. What About Live Browser Multiplayer on `FusionFall.org` (`FusionFall Forever`)?
+## 3. What About Live Browser Multiplayer on `FusionFall.org` (`FusionFall.org`)?
 
-Players often ask how offline **FusionFall Reborn (`fusionfallreborn.com`)** relates to live online multiplayer on **[FusionFall Forever (`fusionfall.org`)](https://fusionfall.org/fusionfall-safety/)**:
+Players often ask how offline **FusionFall Reborn (`fusionfallreborn.com`)** relates to live online multiplayer on **[FusionFall.org (`fusionfall.org`)](https://fusionfall.org/fusionfall-safety/)**:
 
 * **Zero-Install Standard WebGL2 Browser Sandbox:** On `fusionfall.org`, the entire game runs directly inside Chrome, Edge, Firefox, or Safari over HTTPS/TLS using standard HTML5, WebAssembly, and WebGL2 — isolated inside your browser's native origin sandbox with **zero `.exe` download and zero browser plug-in required**.
-* **Fail-Closed RSA-3072 Signed Desktop Updates:** For players who choose the optional Forever Windows desktop launcher, live content bundles require cryptographic RSA-3072 publisher signature verification before loading.
-* **No Relation to Defunct Third-Party Projects:** `FusionFall Forever` (`fusionfall.org`) and `FusionFall Reborn` (`fusionfallreborn.com`) are completely independent from — and share zero code, staff, or databases with — older or defunct fan projects such as *FusionFall 2*, *FusionFall Legacies*, or historical *FusionFall Retro*.
+* **Fail-Closed RSA-3072 Signed Desktop Updates:** For players who choose the optional FusionFall.org Windows desktop launcher, live content bundles require cryptographic RSA-3072 publisher signature verification before loading.
+* **No Relation to Defunct Third-Party Projects:** `FusionFall.org` (`fusionfall.org`) and `FusionFall Reborn` (`fusionfallreborn.com`) are completely independent from — and share zero code, staff, or databases with — older or defunct fan projects such as *FusionFall 2*, *FusionFall Legacies*, or historical *FusionFall Retro*.
 * **Universal Fan-Server Password Rule:** Just like any independent game community, always generate a **unique password** for every multiplayer server you join and never reuse passwords from your email, banking, or Discord accounts.

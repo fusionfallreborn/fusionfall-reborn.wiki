@@ -1,6 +1,6 @@
 # December WASM Client Decompilation and 5 Modding Editors
 
-Unlike closed-source fan servers that only expose a web login screen, **FusionFall Reborn** is built as an open-source reverse-engineering, preservation, and modding platform for *Cartoon Network Universe: FusionFall*.
+Unlike closed-source fan servers that only expose a web login screen, **FusionFall Reborn** is built as an open-source reverse-engineering, preservation, and modding platform for *FusionFall*.
 
 * **Technical Overview & Architecture Hub:** **[https://fusionfallreborn.com/open-source-decomp-and-modding/](https://fusionfallreborn.com/open-source-decomp-and-modding/)**
 * **Tagged Source Directory Map:** **[https://fusionfallreborn.com/docs/source-map/](https://fusionfallreborn.com/docs/source-map/)**
@@ -35,4 +35,4 @@ Every FusionFall Reborn source and Windows distribution includes five visual mod
 
 * **MIT Project Code:** All original FusionFall Reborn launcher, gateway, C++20/WASM runtime modules, decompilation tooling, and 5 editors are licensed under the **MIT License** ([`LICENSE.md`](https://github.com/fusionfallreborn/fusionfall-reborn/blob/v1.7.1/LICENSE.md)).
 * **Upstream OpenFusion Server Foundation:** Our bundled localhost C++17 server builds openly upon **[OpenFusionProject/OpenFusion](https://github.com/OpenFusionProject/OpenFusion)** (MIT License), extended with December protocol handlers ([Protocol Changes](https://fusionfallreborn.com/docs/development/protocol-changes/)) and 66 persisted `DecemberCounters` gameplay hooks.
-* **Original Game IP:** *Cartoon Network Universe: FusionFall* characters, artwork, and audio remain the property of Cartoon Network / Warner Bros. Discovery; see **[Credits & Disclaimer](https://fusionfallreborn.com/disclaimer/)**.
+* **Original Game IP:** *FusionFall* characters, artwork, and audio remain the property of classic animated / Warner Bros. Discovery; see **[Credits & Disclaimer](https://fusionfallreborn.com/disclaimer/)**.
